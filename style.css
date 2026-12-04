@@ -1,0 +1,176 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #fffaf0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    min-height: 280px;
+    background: #351052;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 40px 8%;
+    gap: 30px;
+}
+
+.texto-header span {
+    color: #ffca38;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.texto-header h1 {
+    font-size: clamp(32px, 5vw, 55px);
+    margin: 15px 0;
+}
+
+.texto-header p {
+    color: #e2d3ed;
+    font-size: 17px;
+}
+
+.decoracao {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.balao {
+    width: 65px;
+    height: 85px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0;
+    position: relative;
+}
+
+.balao::after {
+    content: "";
+    position: absolute;
+    bottom: -15px;
+    width: 1px;
+    height: 18px;
+    background: white;
+}
+
+.balao-1 {
+    background: #a65bd1;
+}
+
+.balao-2 {
+    background: #ffca38;
+    transform: translateY(-15px);
+}
+
+.presente {
+    font-size: 75px;
+}
+
+main {
+    flex: 1;
+    min-height: 400px;
+}
+
+footer {
+    min-height: 70px;
+    background: #351052;
+    border-top: 5px solid #ffca38;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+section {
+    max-width: 600px;
+    margin: 20px;
+    padding: 30px;
+    background: #f0e5fa;
+    border-left: 6px solid #ffca38;
+    border-radius: 12px;
+}
+
+section h2{
+    color: #351052;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+section ol {
+    padding-left: 25px;
+    color: #351052;
+}
+
+section ul {
+    padding-left: 25px;
+    color: #351052;
+}
+
+section li {
+    padding: 8px 0;
+    font-size: 16px;
+}
+
+section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+section label {
+    color: #351052;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+section input,
+section select {
+    padding: 12px;
+    border: 1px solid #a65bd1;
+    border-radius: 8px;
+    background: white;
+    font-size: 15px;
+    outline-color: #ffca38;
+}
+
+section button {
+    margin-top: 15px;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #351052;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+section button:hover {
+    background: #542477;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    color: #ffca38;
+    font-size: 15px;
+}

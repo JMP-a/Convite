@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite de Aniversário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="texto-header">
+            <span>UMA OCASIÃO ESPECIAL</span>
+            <h1>Você foi convidado!</h1>
+            <p>Prepare-se para comemorar!</p>
+        </div>
+
+        <div class="decoracao">
+            <div class="balao balao-1">●</div>
+            <div class="balao balao-2">●</div>
+            <div class="balao balao-1">●</div>
+        </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Informações</h2>
+        <ul>
+          <li>hora</li>
+          <li>data</li>
+          <li><a href="">local</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>O que levar?</h2>
+        <ol>
+          <li>item 1</li>
+          <li>item 2</li>
+          <li>item 3</li>
+        </ol>
+      </section>
+      <section>
+        <h2>Você vem?</h2>
+        <form>
+          <label for="nome">Seu nome:</label>
+          <input
+            type="text"
+            id="nome"
+            name="nome"
+            placeholder="Digite seu nome"
+            required
+          >
+          <label for="presenca">Você vai comparecer?</label>
+          <select id="presenca" name="presenca" required>
+            <option value="" disabled selected>Selecione uma opção</option>
+            <option value="sim">Sim, estarei lá!</option>
+            <option value="nao">Não poderei ir</option>
+          </select>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+      
+    </main>
+
+    <footer>
+      <p>Obrigado por fazer parte desse momento especial! 💜</p>
+    </footer>
+
+    <script src="script.js"></script>
+  
+</body>
+</html>
